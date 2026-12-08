@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  datos.dtd — Define la estructura válida de datos.xml
+  Anthony Barber Shop · Bahoruco, República Dominicana
+-->
+
+<!-- Raíz: una lista de uno o más servicios -->
+<!ELEMENT servicios (servicio+)>
+
+<!-- Cada servicio tiene estos datos, en este orden -->
+<!ELEMENT servicio (nombre, descripcion, duracion, precio)>
+<!ATTLIST servicio
+  id        ID                                  #REQUIRED
+  categoria (cabello | barba | combo | cuidado) #REQUIRED
+  popular   (si | no)                           #IMPLIED
+>
+
+<!ELEMENT nombre      (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+
+<!-- Duración en minutos -->
+<!ELEMENT duracion    (#PCDATA)>
+
+<!-- Precio en pesos dominicanos -->
+<!ELEMENT precio      (#PCDATA)>
+<!ATTLIST precio
+  moneda CDATA #FIXED "DOP"
+>

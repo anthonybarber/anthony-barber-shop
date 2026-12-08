@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anthony Barber Shop | Barbería en Bahoruco, República Dominicana</title>
+  <meta name="description" content="Anthony Barber Shop: cortes clásicos, degradados, arreglo de barba y afeitado con navaja en Bahoruco, República Dominicana. Reserva tu cita.">
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Anthony Barber Shop, ir al inicio">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span>Anthony <small>Barber Shop</small></span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="about.html">Nosotros</a></li>
+          <li><a href="catalog.html">Catálogo</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="pole-bar" aria-hidden="true"></div>
+  </header>
+
+  <main id="contenido">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow">Bahoruco · República Dominicana</p>
+          <h1 id="hero-title" class="hero__title">El arte del buen corte, <span>con estilo clásico.</span></h1>
+          <p class="hero__lead">Cortes precisos, barbas impecables y la atención de siempre. En Anthony Barber Shop cada visita es una experiencia pensada para que salgas luciendo tu mejor versión.</p>
+          <div class="btn-row">
+            <a class="btn" href="contact.html">Reservar cita</a>
+            <a class="btn btn--outline" href="catalog.html">Ver servicios</a>
+          </div>
+          <ul class="hero__facts" aria-label="Datos destacados">
+            <li><strong>8</strong><span>servicios</span></li>
+            <li><strong>6 días</strong><span>a la semana</span></li>
+            <li><strong>RD$ 350</strong><span>precio desde</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="pole"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POR QUÉ ELEGIRNOS -->
+    <section class="section section--dark" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section__header text-center">
+          <p class="eyebrow">Por qué elegirnos</p>
+          <h2 id="why-title">Más que un corte de cabello</h2>
+          <hr class="divider">
+          <p class="lead">Combinamos la tradición de la barbería clásica con técnicas modernas y un trato cercano.</p>
+        </header>
+
+        <div class="grid grid--3">
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg>
+            </span>
+            <h3>Barberos con oficio</h3>
+            <p>Años de práctica en degradados, tijera y barba. Escuchamos lo que quieres y lo hacemos realidad.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.500 3.400 8 8 9 4.600-1 8-4.500 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <h3>Higiene primero</h3>
+            <p>Herramientas desinfectadas entre cliente y cliente, y productos de calidad para el cuidado de tu piel.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.700 5.600 6.100.9-4.400 4.300 1 6.100L12 17l-5.400 2.900 1-6.100L3.200 9.500l6.100-.9z"/></svg>
+            </span>
+            <h3>Ambiente premium</h3>
+            <p>Un espacio cómodo y elegante para relajarte, conversar y disfrutar de una bebida mientras te atendemos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORÍAS -->
+    <section class="section section--light" aria-labelledby="cat-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow">Nuestros servicios</p>
+          <h2 id="cat-title">Elige tu estilo</h2>
+          <hr class="divider">
+          <p class="lead">Explora el catálogo completo con duración y precios en pesos dominicanos.</p>
+        </header>
+
+        <div class="grid grid--4">
+          <article class="card reveal">
+            <h3>Cabello</h3>
+            <p>Clásico, degradado y todo lo que necesites para un corte a tu medida.</p>
+            <a href="catalog.html?cat=cabello">Ver cortes<span class="visually-hidden"> de cabello</span> →</a>
+          </article>
+          <article class="card reveal">
+            <h3>Barba</h3>
+            <p>Perfilado, recorte y afeitado tradicional con navaja.</p>
+            <a href="catalog.html?cat=barba">Ver servicios<span class="visually-hidden"> de barba</span> →</a>
+          </article>
+          <article class="card reveal">
+            <h3>Combos</h3>
+            <p>Corte y barba juntos, o la experiencia premium completa.</p>
+            <a href="catalog.html?cat=combo">Ver combos →</a>
+          </article>
+          <article class="card reveal">
+            <h3>Cuidado</h3>
+            <p>Tratamientos faciales y corte infantil para toda la familia.</p>
+            <a href="catalog.html?cat=cuidado">Ver cuidado<span class="visually-hidden"> personal</span> →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÓMO RESERVAR -->
+    <section class="section" aria-labelledby="steps-title">
+      <div class="container">
+        <header class="section__header text-center">
+          <p class="eyebrow">Reserva fácil</p>
+          <h2 id="steps-title">Tu cita en tres pasos</h2>
+          <hr class="divider">
+        </header>
+
+        <div class="grid grid--3">
+          <article class="card reveal">
+            <span class="step__number" aria-hidden="true">01</span>
+            <h3>Elige tu servicio</h3>
+            <p>Revisa el catálogo y escoge el servicio que más se ajuste a lo que buscas.</p>
+          </article>
+          <article class="card reveal">
+            <span class="step__number" aria-hidden="true">02</span>
+            <h3>Pide tu cita</h3>
+            <p>Completa el formulario de contacto con tu fecha y hora preferidas.</p>
+          </article>
+          <article class="card reveal">
+            <span class="step__number" aria-hidden="true">03</span>
+            <h3>Llega y relájate</h3>
+            <p>Nosotros nos encargamos del resto. Solo siéntate y disfruta.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta" aria-labelledby="cta-title">
+      <div class="container reveal">
+        <h2 id="cta-title">¿Listo para tu próximo corte?</h2>
+        <p>Reserva hoy y asegura tu espacio con nuestros barberos.</p>
+        <a class="btn" href="contact.html">Reservar ahora</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="pole-bar" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer__grid">
+        <section aria-labelledby="f-about">
+          <h2 id="f-about">Anthony Barber Shop</h2>
+          <p>Barbería clásica en Bahoruco, República Dominicana. Estilo, precisión y buen trato en cada visita.</p>
+        </section>
+        <nav aria-labelledby="f-nav">
+          <h2 id="f-nav">Navegación</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Nosotros</a></li>
+            <li><a href="catalog.html">Catálogo</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="f-contact">
+          <h2 id="f-contact">Contacto</h2>
+          <address>
+            <p>Calle Belisario Oviedo #7<br>Tamayo, Bahoruco, RD<br>
+            <a href="tel:+18095550142">809-555-0142</a><br>
+            <a href="mailto:anthonybarbershop25@gmail.com">anthonybarbershop25@gmail.com</a></p>
+          </address>
+        </section>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="year">2026</span> Anthony Barber Shop. Todos los derechos reservados.</p>
+        <p>Proyecto final · Bahoruco, República Dominicana</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo de servicios | Anthony Barber Shop</title>
+  <meta name="description" content="Catálogo de servicios y precios de Anthony Barber Shop: cortes, degradados, barba, afeitado con navaja y combos en Bahoruco, RD.">
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Anthony Barber Shop, ir al inicio">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span>Anthony <small>Barber Shop</small></span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Nosotros</a></li>
+          <li><a href="catalog.html" aria-current="page">Catálogo</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="pole-bar" aria-hidden="true"></div>
+  </header>
+
+  <main id="contenido">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <p class="eyebrow">Catálogo</p>
+        <h1 id="page-title">Nuestros servicios</h1>
+        <p>Precios en pesos dominicanos (RD$). Elige un servicio y reserva tu cita.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="lista-title">
+      <div class="container">
+        <h2 id="lista-title" class="visually-hidden">Lista de servicios</h2>
+
+        <!-- Filtros: se activan con JavaScript y re-aplican el XSLT con un parámetro -->
+        <fieldset class="filters" id="filters" hidden>
+          <legend>Filtrar por categoría</legend>
+          <button type="button" class="chip" data-cat="todos" aria-pressed="true">Todos</button>
+          <button type="button" class="chip" data-cat="cabello" aria-pressed="false">Cabello</button>
+          <button type="button" class="chip" data-cat="barba" aria-pressed="false">Barba</button>
+          <button type="button" class="chip" data-cat="combo" aria-pressed="false">Combos</button>
+          <button type="button" class="chip" data-cat="cuidado" aria-pressed="false">Cuidado</button>
+        </fieldset>
+
+        <p class="result-count" id="result-count" role="status" aria-live="polite"></p>
+
+        <!-- Aquí se inserta el resultado de aplicar catalogo.xsl a datos.xml -->
+        <div id="catalog-output" aria-busy="true">
+          <p class="status-box"><span class="spinner" aria-hidden="true"></span> Cargando servicios…</p>
+        </div>
+
+        <noscript>
+          <p class="status-box status-box--error">El catálogo necesita JavaScript. Actívalo o <a href="contact.html">contáctanos</a> para conocer nuestros servicios y precios.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="section cta" aria-labelledby="cta-title">
+      <div class="container reveal">
+        <h2 id="cta-title">¿No encuentras lo que buscas?</h2>
+        <p>Cuéntanos qué tienes en mente y lo conversamos antes de tu cita.</p>
+        <a class="btn" href="contact.html">Escríbenos</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="pole-bar" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer__grid">
+        <section aria-labelledby="f-about">
+          <h2 id="f-about">Anthony Barber Shop</h2>
+          <p>Barbería clásica en Bahoruco, República Dominicana. Estilo, precisión y buen trato en cada visita.</p>
+        </section>
+        <nav aria-labelledby="f-nav">
+          <h2 id="f-nav">Navegación</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Nosotros</a></li>
+            <li><a href="catalog.html">Catálogo</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="f-contact">
+          <h2 id="f-contact">Contacto</h2>
+          <address>
+            <p>Calle Belisario Oviedo #7<br>Tamayo, Bahoruco, RD<br>
+            <a href="tel:+18095550142">809-555-0142</a><br>
+            <a href="mailto:anthonybarbershop25@gmail.com">anthonybarbershop25@gmail.com</a></p>
+          </address>
+        </section>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="year">2026</span> Anthony Barber Shop. Todos los derechos reservados.</p>
+        <p>Proyecto final · Bahoruco, República Dominicana</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Polyfill de XSLT (xslt-polyfill de Mason Freed, archivo local).
+       La bandera debe definirse ANTES de cargar el script: solo se instala
+       si el navegador no tiene XSLTProcessor nativo. -->
+  <script>window.xsltUsePolyfillOnlyIfNeeded = true;</script>
+  <script src="js/xslt-polyfill.min.js"></script>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+</body>
+</html>

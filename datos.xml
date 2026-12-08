@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE servicios SYSTEM "datos.dtd">
+<!-- Catálogo de servicios · Anthony Barber Shop. Precios en pesos dominicanos (DOP). -->
+<servicios>
+
+  <servicio id="s01" categoria="cabello" popular="si">
+    <nombre>Corte Clásico</nombre>
+    <descripcion>Corte a tijera y máquina con acabado limpio, lavado y peinado con producto premium.</descripcion>
+    <duracion>40</duracion>
+    <precio moneda="DOP">500</precio>
+  </servicio>
+
+  <servicio id="s02" categoria="cabello" popular="no">
+    <nombre>Degradado (Fade)</nombre>
+    <descripcion>Degradado bajo, medio o alto con transiciones suaves y líneas definidas al detalle.</descripcion>
+    <duracion>45</duracion>
+    <precio moneda="DOP">600</precio>
+  </servicio>
+
+  <servicio id="s03" categoria="barba" popular="si">
+    <nombre>Arreglo de Barba</nombre>
+    <descripcion>Perfilado, recorte y definición de la barba con navaja y toalla caliente.</descripcion>
+    <duracion>30</duracion>
+    <precio moneda="DOP">350</precio>
+  </servicio>
+
+  <servicio id="s04" categoria="barba" popular="no">
+    <nombre>Afeitado con Navaja</nombre>
+    <descripcion>Afeitado tradicional con espuma artesanal, navaja recta y bálsamo calmante.</descripcion>
+    <duracion>35</duracion>
+    <precio moneda="DOP">450</precio>
+  </servicio>
+
+  <servicio id="s05" categoria="combo" popular="si">
+    <nombre>Combo Caballero</nombre>
+    <descripcion>Corte de cabello y arreglo de barba en una sola visita. Nuestro servicio más pedido.</descripcion>
+    <duracion>70</duracion>
+    <precio moneda="DOP">800</precio>
+  </servicio>
+
+  <servicio id="s06" categoria="combo" popular="no">
+    <nombre>Experiencia Premium</nombre>
+    <descripcion>Corte, afeitado con navaja, mascarilla facial, masaje relajante y bebida de cortesía.</descripcion>
+    <duracion>90</duracion>
+    <precio moneda="DOP">1,500</precio>
+  </servicio>
+
+  <servicio id="s07" categoria="cuidado" popular="no">
+    <nombre>Tratamiento Facial</nombre>
+    <descripcion>Limpieza profunda, exfoliación y mascarilla hidratante para una piel fresca.</descripcion>
+    <duracion>30</duracion>
+    <precio moneda="DOP">700</precio>
+  </servicio>
+
+  <servicio id="s08" categoria="cuidado" popular="no">
+    <nombre>Corte Infantil</nombre>
+    <descripcion>Corte con paciencia y estilo para los más pequeños (hasta 12 años).</descripcion>
+    <duracion>30</duracion>
+    <precio moneda="DOP">350</precio>
+  </servicio>
+
+</servicios>
